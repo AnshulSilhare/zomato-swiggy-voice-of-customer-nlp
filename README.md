@@ -123,8 +123,8 @@ The dataset suffers from severe class imbalance (57.7% negative vs 16.3% neutral
 
 ```bash
 # Clone the repo
-git clone https://github.com/yourusername/zomato-swiggy-sentiment.git
-cd zomato-swiggy-sentiment
+git clone https://github.com/AnshulSilhare/zomato-swiggy-voice-of-customer-nlp.git
+cd zomato-swiggy-voice-of-customer-nlp
 
 # Install dependencies
 pip install google-play-scraper nltk scikit-learn imbalanced-learn wordcloud vaderSentiment pandas matplotlib seaborn

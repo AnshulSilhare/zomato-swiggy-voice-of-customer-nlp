@@ -46,6 +46,6 @@ The company that fixes support response time and delivery accuracy first will wi
 ---
 
 Full code, SMOTE pipeline, notebook, and 12 charts on GitHub 👇
-[github.com/yourusername/zomato-swiggy-sentiment]
+https://github.com/AnshulSilhare/zomato-swiggy-voice-of-customer-nlp
 
 #TextAnalytics #NLP #DataScience #Python #MachineLearning #Zomato #Swiggy #SMOTE #DataDriven #SentimentAnalysis #WebScraping
