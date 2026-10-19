@@ -1,0 +1,153 @@
+{
+  "total_reviews": 1065,
+  "zomato_reviews": 521,
+  "swiggy_reviews": 544,
+  "sentiment_counts": {
+    "negative": 614,
+    "positive": 277,
+    "neutral": 174
+  },
+  "sentiment_pct": {
+    "negative": 57.7,
+    "positive": 26.0,
+    "neutral": 16.3
+  },
+  "rating_counts": {
+    "1": 360,
+    "2": 254,
+    "3": 174,
+    "4": 136,
+    "5": 141
+  },
+  "sarcastic_count": 68,
+  "sarcastic_pct": 6.38,
+  "avg_review_length": 95.9,
+  "avg_word_count": 10.0,
+  "ml_models": [
+    {
+      "Model": "Logistic Regression (tuned)",
+      "Accuracy": 65.26,
+      "Macro F1": 48.41
+    },
+    {
+      "Model": "Multinomial NB",
+      "Accuracy": 60.56,
+      "Macro F1": 50.35
+    },
+    {
+      "Model": "Linear SVC",
+      "Accuracy": 64.79,
+      "Macro F1": 48.17
+    },
+    {
+      "Model": "Random Forest",
+      "Accuracy": 67.14,
+      "Macro F1": 47.69
+    },
+    {
+      "Model": "Gradient Boosting",
+      "Accuracy": 64.32,
+      "Macro F1": 47.44
+    }
+  ],
+  "best_model": "Multinomial NB",
+  "best_macro_f1": 50.35,
+  "best_accuracy": 60.56,
+  "majority_baseline": 57.7,
+  "best_C_param": 10.0,
+  "smote_applied": true,
+  "tfidf_ngram_range": "(1,2)",
+  "negative_review_drivers": {
+    "support": 30.3,
+    "app_issues": 29.5,
+    "delivery_late": 27.9,
+    "refund_payment": 27.4,
+    "food_quality": 16.1
+  },
+  "zomato_neg_pct": 57.0,
+  "swiggy_neg_pct": 58.3,
+  "top10_unigrams": [
+    [
+      "order",
+      294
+    ],
+    [
+      "delivery",
+      283
+    ],
+    [
+      "app",
+      220
+    ],
+    [
+      "not",
+      219
+    ],
+    [
+      "food",
+      207
+    ],
+    [
+      "good",
+      174
+    ],
+    [
+      "service",
+      163
+    ],
+    [
+      "time",
+      155
+    ],
+    [
+      "customer",
+      153
+    ],
+    [
+      "zomato",
+      132
+    ]
+  ],
+  "top10_trigrams": [
+    [
+      "delivery charge high",
+      6
+    ],
+    [
+      "good service good",
+      6
+    ],
+    [
+      "delivery not available",
+      5
+    ],
+    [
+      "app good service",
+      5
+    ],
+    [
+      "customer support pathetic",
+      4
+    ],
+    [
+      "cash delivery not",
+      4
+    ],
+    [
+      "food delivery app",
+      4
+    ],
+    [
+      "delivery good service",
+      4
+    ],
+    [
+      "kam kar dijiye",
+      3
+    ],
+    [
+      "worst delivery service",
+      3
+    ]
+  ]
+}
