@@ -127,7 +127,7 @@ git clone https://github.com/AnshulSilhare/zomato-swiggy-voice-of-customer-nlp.g
 cd zomato-swiggy-voice-of-customer-nlp
 
 # Install dependencies
-pip install google-play-scraper nltk scikit-learn imbalanced-learn wordcloud vaderSentiment pandas matplotlib seaborn
+pip install -r requirements.txt
 
 # Step 1: Scrape fresh reviews (or use the included CSV)
 python scraper.py
